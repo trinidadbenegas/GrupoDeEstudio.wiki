@@ -1,6 +1,7 @@
 ### ¿Qué debemos mejorar en nuestros próximos _sprints_?
 
-Al inicio la comunicación fue un tanto complicada, pero una vez que se identificaron los miembros estables del grupo, la comunicación comenzó a ser más frecuente. Sin embargo, la comunicación entre los miembros  es aún un aspecto por mejorar, queremos que sea más fluida y aun más frecuente. Para el futuro tendremos que comunicar las decisiones y el estado de las tareas adquiridas por cada miembro con más tiempo de antelación para conocer la situación en que se encuentra el equipo y, en virtud de esto, planificar con mayor rapidez las acciones futuras necesarias.
+Al inicio la comunicación fue un tanto complicada, pero una vez que se identificaron los miembros estables del grupo, la comunicación comenzó a ser más frecuente. Sin embargo, la comunicación entre los miembros  es aún un aspecto por mejorar, queremos que sea más fluida y aun más frecuente. Para el futuro tendremos que comunicar las decisiones y el estado de las tareas adquiridas por cada miembro con más tiempo de antelación para conocer la situación en que se encuentra el equipo y, en virtud de esto, planificar con mayor rapidez las acciones futuras necesarias. 
+
 
 
 ### **Análisis del caso de Peluquería Canina.**
